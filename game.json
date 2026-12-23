@@ -1,0 +1,15 @@
+{
+  "id": "doorbell-deadline",
+  "name": "DOORBELL DEADLINE",
+  "icon": "https://raw.githubusercontent.com/Rokudaime007009/doorbelldeadline_v1.0.1_game/main/icon.png",
+  "visibility": "public",
+  "repo": "Rokudaime007009/doorbelldeadline_v1.0.1_game",
+  "version": "1.0.1",
+  "releaseTag": "v1.0.1",
+  "versionHint": "v1.0.1",
+  "pcAsset": "payload-pc\\.part\\d+\\.bin$",
+  "androidAsset": "payload-android\\.part\\d+\\.bin$",
+  "pcExe": "DOORBELL DEADLINE.exe",
+  "androidPackage": "com.douglas.doorbelldeadline",
+  "androidActivity": "com.douglas.doorbelldeadline.MainActivity"
+}
